@@ -460,5 +460,12 @@
     "macro": 0.0,
     "ai": null,
     "coverage": 13.6
+  },
+  {
+    "as_of": "2026-12-21",
+    "overall": 12.5,
+    "macro": 12.5,
+    "ai": null,
+    "coverage": 18.2
   }
 ]
